@@ -1,0 +1,30 @@
+{
+  "dev_db2" : {
+    "url" : "jdbc:db2://<db2 server host>:<port>/<db name>",
+    "username" : "<username>",
+    "password" : "<clear text password, will be encrypted in the first launch>",
+    "driver" : "com.ibm.db2.jcc.DB2Driver",
+    "wrapUpDisplay" : false,
+    "showLob" : true,
+    "maxColumnWidth" : 100,
+    "maxRows" : 0,
+    "properties" : {
+      "currentSchema" : "<schema name>",
+      "queryTimeoutInterruptProcessingMode" : "2"
+    }
+  },
+  "dev_sqlserver" : {
+    "url" : "jdbc:sqlserver://<sql sever host>:<port>",
+    "username" : "<username>",
+    "password" : "<clear text password, will be encrypted in the first launch>",
+    "driver" : null,
+    "wrapUpDisplay" : false,
+    "showLob" : false,
+    "maxColumnWidth" : -1,
+    "maxRows" : 0,
+    "properties" : {
+      "DatabaseName" : "<db name>",
+      "Schema" : "<schema name>"
+    }
+  }
+}
