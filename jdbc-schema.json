@@ -1,30 +1,71 @@
 {
-  "dev_db2" : {
-    "url" : "jdbc:db2://<db2 server host>:<port>/<db name>",
-    "username" : "<username>",
-    "password" : "<clear text password, will be encrypted in the first launch>",
+  "dev_etl_own" : {
+    "url" : "jdbc:db2://p-tad3.rcmp-grc.gc.ca:416/IIS_ETL",
+    "username" : "CPCR23",
+    "password" : "W+mYOD3SI0EJs4LNFkjzo2lVG3uKl21MopOissJMGq7Abing",
     "driver" : "com.ibm.db2.jcc.DB2Driver",
     "wrapUpDisplay" : false,
     "showLob" : true,
     "maxColumnWidth" : 100,
     "maxRows" : 0,
     "properties" : {
-      "currentSchema" : "<schema name>",
+      "currentSchema" : "IISZETL",
       "queryTimeoutInterruptProcessingMode" : "2"
     }
   },
-  "dev_sqlserver" : {
-    "url" : "jdbc:sqlserver://<sql sever host>:<port>",
-    "username" : "<username>",
-    "password" : "<clear text password, will be encrypted in the first launch>",
+  "dev_etl" : {
+    "url" : "jdbc:db2://p-tad3.rcmp-grc.gc.ca:416/IIS_ETL",
+    "username" : "DIISAI01",
+    "password" : "dxh8+8O+4WxGNHzFwKqkFwR81I8YTNJZIAAcS2xkB3pcr/CT",
+    "driver" : "com.ibm.db2.jcc.DB2Driver",
+    "wrapUpDisplay" : false,
+    "showLob" : true,
+    "maxColumnWidth" : 100,
+    "maxRows" : 0,
+    "properties" : {
+      "currentSchema" : "IISZETL",
+      "queryTimeoutInterruptProcessingMode" : "2"
+    }
+  },
+  "dev_web" : {
+    "url" : "jdbc:db2://p-tad3.rcmp-grc.gc.ca:416/IIS_ETL",
+    "username" : "DIISAI01",
+    "password" : "XtSygrwMJbQtQyCMmaI5/kT9dCpgS6AIWgq3eKtFMw9S2bUy",
+    "driver" : "com.ibm.db2.jcc.DB2Driver",
+    "wrapUpDisplay" : false,
+    "showLob" : false,
+    "maxColumnWidth" : -1,
+    "maxRows" : 0,
+    "properties" : {
+      "currentSchema" : "IISZWEB",
+      "queryTimeoutInterruptProcessingMode" : "2"
+    }
+  },
+  "dev_pros" : {
+    "url" : "jdbc:sqlserver://acpic-vm3342.natl.rossdev.rcmp-grc.gc.ca:1443",
+    "username" : "WebIDOLUser",
+    "password" : "ndtvKvCriKcvTDd/0yujvJxqmLOk51FUVJJvpKhdVx/st9Yqv+k=",
     "driver" : null,
     "wrapUpDisplay" : false,
     "showLob" : false,
     "maxColumnWidth" : -1,
     "maxRows" : 0,
     "properties" : {
-      "DatabaseName" : "<db name>",
-      "Schema" : "<schema name>"
+      "DatabaseName" : "NicheRMS_IIS"
+    }
+  },
+  "dev_primerms" : {
+    "url" : "jdbc:sqlserver://acpic-vm3342.natl.rossdev.rcmp-grc.gc.ca:1443",
+    "username" : "idolSearch",
+    "password" : "mZ5WiBnSpG6rXnUCivYqgKVndwsPubgrIEZ6wPJ72rnJDfv4im0=",
+    "driver" : null,
+    "wrapUpDisplay" : false,
+    "showLob" : false,
+    "maxColumnWidth" : -1,
+    "maxRows" : 0,
+    "properties" : {
+      "DatabaseName" : "EDIV_RMS",
+      "Schema" : "dbo"
     }
   }
 }
